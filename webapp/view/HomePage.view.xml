@@ -11,8 +11,32 @@
         <VBox id="vboxMain">
             <HBox id="hboxHeader" class="greenHeader">
                 <Button id="btnLog" icon="sap-icon://log" type="Transparent" press="onPress" class="outlinedButton" />
-                <Button id="btnCustomBlue1" text="Custom Blue" class="myCustomButton" press="onPress" />
-                <Button id="btnCustomBlue2" text="Custom Blue" class="myCustomButton" press="onPress" />
+                <HBox class="cancelbtn">
+                <HBox class="myCustomButton custbtn">
+                    <Text class="custbtntxt custPrfix" text="1 CUST" />
+                    <Button id="bt2nLog" icon="sap-icon://customer" type="Transparent" class="iconButton"/>
+                    <Text class="custbtntxt custSufix" text="MER" />
+                </HBox>
+                    <Button id="bt3nLog" icon="sap-icon://sys-cancel-2" type="Transparent" class="iconCancel"/>
+                    <Text class="txtCacl" text="End Contact"></Text>
+                </HBox>
+                <HBox class="navRightContainer">
+                    <HBox >
+                        
+                        <Button icon="sap-icon://refresh" class="clsRfhbtn"></Button>
+                        <Text class="clsRfhtxt" text="Refresh"></Text>
+                    </HBox>
+                    <FlexBox direction="Row" justifyContent="Start" wrap="Wrap">
+                        <FlexBox class="labelBox complaint"><Text text="Complaint 0" /></FlexBox>
+                        <FlexBox class="labelBox alert"><Text text="Account Alert 0" /></FlexBox>
+                        <FlexBox  class="labelBox telephone"><Text text="Telephone 0" /></FlexBox>
+                        <FlexBox class="labelBox verbal"><Text text="Verbal 0" /></FlexBox>
+                        <FlexBox class="labelBox livechat"><Text text="Live Chat 0" /></FlexBox>
+                        <FlexBox class="labelBox written"><Text text="Written 0" /></FlexBox>
+                        <FlexBox class="labelBox social"><Text text="Social 0" /></FlexBox>
+                        <FlexBox class="labelBox jobs"><Text text="Jobs 1" /></FlexBox>
+                    </FlexBox>
+                </HBox>
             </HBox>
         </VBox>
 
@@ -67,7 +91,7 @@
 
             <VBox>
                 <HBox id="hboxBPBalance" class="hBox">
-                    <Label id="labelBPBalance" text="BP Balance" labelFor="inputBPBalance" />
+                    <Label class="labelBPBalance" id="labelBPBalance" text="BP Balance" labelFor="inputBPBalance" />
                     <Input id="inputBPBalance" width="100px" />
                 </HBox>
 
@@ -80,7 +104,7 @@
                 </HBox>
 
                 <HBox id="hboxLastBillDate" class="hBox">
-                    <Label id="labelLastBillDate" text="Last Bill Date" labelFor="inputLastBillDate" />
+                    <Label class="labelLastBillDate" id="labelLastBillDate" text="Last Bill Date" labelFor="inputLastBillDate" />
                     <Input id="inputLastBillDate" width="100px" />
                     <Input width="40px" value="FIN" class="inputFin" id="inputFin" />
                     <FlexBox>
@@ -88,34 +112,34 @@
                     </FlexBox>
                 </HBox>
             </VBox>
+            <VBox class="conscls">
+                <HBox>
+                    <Label class="labelMRU" id="labelMRU" text="MRU" labelFor="inputMRU" />
+                    <Input id="inputMRU" width="100px" />
+                </HBox>
+                <HBox>
+                    <Label class="labelAMC" id="labelAMC" text="AMC" labelFor="inputAMC" />
+                    <Input id="inputAMC" width="100px" />
+                </HBox>    
+                <HBox>
+                    <Label class="labelPerCons" id="labelPerCons" text="Per Cons" labelFor="inputPerCons" />
+                    <Input id="inputPerCons" width="100px" />
+                </HBox>
+                <HBox>
+                    <Label id="labelPerConsFrom" text="Per Cons from" labelFor="inputPerConsFrom" />
+                    <Input id="inputPerConsFrom" width="100px" />
+                </HBox>
+                <HBox>
+                    <Label class="anuCncls" id="labelAnnualCons" text="Annual Cons" labelFor="inputAnnualCons" />
+                    <Input id="inputAnnualCons" width="100px" />
+                </HBox>          
+            </VBox>
 
-            <HBox>
-                <VBox>
+            
+                
+                <VBox class="clsForm4">
                     <HBox>
-                        <Label id="labelMRU" text="MRU" labelFor="inputMRU" />
-                        <Input id="inputMRU" width="100px" />
-                    </HBox>
-                    <HBox>
-                        <Label id="labelAMC" text="AMC" labelFor="inputAMC" />
-                        <Input id="inputAMC" width="100px" />
-                    </HBox>
-                    <HBox>
-                        <Label id="labelPerCons" text="Per Cons" labelFor="inputPerCons" />
-                        <Input id="inputPerCons" width="100px" />
-                    </HBox>
-                    <HBox>
-                        <Label id="labelPerConsFrom" text="Per Cons from" labelFor="inputPerConsFrom" />
-                        <Input id="inputPerConsFrom" width="100px" />
-                    </HBox>
-                    <HBox>
-                        <Label id="labelAnnualCons" text="Annual Cons" labelFor="inputAnnualCons" />
-                        <Input id="inputAnnualCons" width="100px" />
-                    </HBox>
-                </VBox>
-
-                <VBox>
-                    <HBox>
-                        <Label id="labelMeter1" text="Meter - 1" labelFor="inputMeter1" />
+                        <Label class="labelMeter1" id="labelMeter1" text="Meter - 1" labelFor="inputMeter1" />
                         <Input id="inputMeter1" width="100px" />
                     </HBox>
                     <HBox>
@@ -123,7 +147,7 @@
                         <Input id="inputAdditionalInfo" width="100px" />
                     </HBox>
                     <HBox>
-                        <Label id="labelWaterTariff" text="Water Tariff" labelFor="inputWaterTariff" />
+                        <Label class="labelWaterTariff" id="labelWaterTariff" text="Water Tariff" labelFor="inputWaterTariff" />
                         <Input id="inputWaterTariff" width="100px" />
                     </HBox>
                     <HBox>
@@ -131,11 +155,11 @@
                         <Input id="inputSewerageTariff" width="100px" />
                     </HBox>
                     <HBox>
-                        <Label id="labelMeterPriority" text="Meter Priority" labelFor="inputMeterPriority" />
+                        <Label class="labelMeterPriority" id="labelMeterPriority" text="Meter Priority" labelFor="inputMeterPriority" />
                         <Input id="inputMeterPriority" width="100px" />
                     </HBox>
                 </VBox>
-            </HBox>
+           
         </HBox>
 
         <FlexBox class="bgContainer">

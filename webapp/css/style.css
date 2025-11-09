@@ -1,11 +1,9 @@
 .homePage {
     background-color: #FFEAB5 !important;
 }
-.myCustomButton{
-    background-color: rgb(218, 46, 46) ;
-}
+
 .greenHeader{
-    background-color: aquamarine !important;
+    background-color: #22556b !important;
 }
 
 .hBox{
@@ -121,13 +119,21 @@ Text{
     width: 200px;
 }
 
+.myCustomButton {
+    border-radius: none !important;
+}
 
-
+.myCustomButton .sapMBtnInner {
+    background-color:  #1E88C8 !important;   
+    color: white !important;              
+    border-radius: none !important;
+    box-shadow: none !important;
+}
 
 .btnrfh .sapMBtnInner {
     background-color:  #00ACC1 !important;   
     color: white !important;              
-    
+
     box-shadow: none !important;
 }
 
@@ -135,24 +141,6 @@ Text{
     background-color:  #00ACC1 !important;   
     color: white !important;              
     margin-left: 10px;
-    box-shadow: none !important;
-}
-
-
-
-
-.customForm {
-    background-color: transparent !important; /* Cyan color */
-    
-    border-radius: 8px;
-}
-
-/* Remove SAPUI5 default inner backgrounds and borders */
-.customForm .sapUiFormResGrid,
-.customForm .sapUiFormTitle,
-.customForm .sapUiFormContainer {
-    background: none !important;
-    border: none !important;
     box-shadow: none !important;
 }
 
@@ -188,3 +176,151 @@ Text{
    
     font-size: 10px;
 } 
+
+.labelBPBalance{
+    margin-left: 22px;
+}
+
+.labelLastBillDate{
+    margin-left: 17px;
+}
+
+.conscls{
+    margin-left: 30px;
+}
+
+.anuCncls{
+    margin-left:6px ;
+}
+
+.labelPerCons{
+    margin-left: 22px;
+}
+
+.labelAMC{
+    margin-left: 40px;
+}
+
+.labelMRU{
+    margin-left: 40px;
+}
+
+.clsForm4{
+    margin-left: 40px;
+}
+
+.labelMeter1{
+    margin-left: 25px;
+}
+
+.labelWaterTariff{
+    margin-left: 18px;
+}
+
+.labelMeterPriority{
+    margin-left: 10px;
+}
+
+
+.outlinedButton{
+     background-color: #3E7A94;
+}
+
+.outlinedButton .sapUiIcon {
+    
+    color: white !important; 
+   
+    
+}
+
+
+ /* background-color: #225D74; */
+
+
+
+.iconButton .sapMBtnInner {
+    min-width: auto;
+}
+
+.iconButton .sapUiIcon {
+    
+    color: white !important; 
+   
+    
+}
+
+
+
+.custbtntxt{
+    color: white !important; 
+    padding-top: 8px;
+}
+
+.custbtn{
+    background-color:  #1E88C8 !important; 
+    
+}
+
+.custSufix{
+    padding-right: 40px;
+}
+
+.custPrfix{
+    padding-left: 40px;
+}
+
+.custbtn {
+    clip-path: polygon(0 0, 100% 0, 100% calc(100% - 30px), calc(100% - 20px) 100%, 0 100%); 
+}
+
+.iconCancel .sapUiIcon {
+    
+    color: rgb(255, 0, 0) !important; 
+    
+
+}
+
+.cancelbtn{
+     background-color:  #fdfeff !important; 
+    clip-path: polygon(0 0, 100% 0, 100% calc(100% - 30px), calc(100% - 20px) 100%, 0 100%); 
+
+     }
+
+.txtCacl{
+    padding-top: 8px;
+    padding-right: 25px;
+}
+
+.navRightContainer{
+    background-color: white;
+    margin-left: auto;
+}
+
+.clsRfhbtn .sapUiIcon {
+    
+    color: black !important; 
+    background-color: transparent;
+    
+
+}
+
+.clsRfhtxt{
+    color: black;
+    padding-top: 8px;
+}
+
+.labelBox{
+    padding: 8px;
+    color: #fff !important;
+}
+
+
+.complaint { background-color: #c0392b;
+color: white; }
+.alert { background-color: #f39c12; }
+.telephone { background-color: #27ae60; }
+.verbal { background-color: #a93226; }
+.livechat { background-color: #e67e22; }
+.written { background-color: #2980b9; }
+.social { background-color: #1abc9c; }
+.jobs { background-color: #b7950b; }
