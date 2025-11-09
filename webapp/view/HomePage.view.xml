@@ -1,0 +1,292 @@
+<mvc:View xmlns:smartmultiedit="sap.ui.comp.smartmultiedit"
+    controllerName="anglianwater.controller.HomePage"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:tnt="sap.tnt"
+    displayBlock="true"
+    xmlns:f="sap.ui.layout.form"
+    xmlns:core="sap.ui.core">
+
+    <Page id="pageHome" class="homePage" title="{i18n>title}">
+        <VBox id="vboxMain">
+            <HBox id="hboxHeader" class="greenHeader">
+                <Button id="btnLog" icon="sap-icon://log" type="Transparent" press="onPress" class="outlinedButton" />
+                <Button id="btnCustomBlue1" text="Custom Blue" class="myCustomButton" press="onPress" />
+                <Button id="btnCustomBlue2" text="Custom Blue" class="myCustomButton" press="onPress" />
+            </HBox>
+        </VBox>
+
+        <HBox>
+            <VBox id="vboxForm">
+                <HBox id="hboxName1" class="hBox nameHbox">
+                    <Label id="labelName1" text="Name 1" labelFor="inputName1" />
+                    <Input id="inputName1" class="inputName1" width="135px" />
+                </HBox>
+
+                <HBox id="hboxName2" class="hBox nameHbox">
+                    <Label id="labelName8" text="Name 2" labelFor="inputName2" />
+                    <Input id="inputName2" class="inputName1" width="135px" />
+                </HBox>
+
+                <HBox class="telcls" id="hboxTelHome">
+                    <RadioButton class="homRadio" id="radioTelHome"/>
+                    <Label id="labelName2" text="Tel (home)" labelFor="inputName2" />
+                    <Input id="inputTelHome" width="100px" />
+                    <Button icon="sap-icon://menu2" type="Emphasized"/>
+                </HBox>
+
+                <HBox class="telmobcls" id="hboxTelMobile">
+                    <RadioButton class="mobRadio" id="radioTelMobile"/>
+                    <Label class="lbmob" id="labelName3" text="Tel (mobile)" labelFor="inputName2" />
+                    <Input id="inputTelMobile" width="100px" />
+                    <Button icon="sap-icon://menu2" type="Emphasized"/>
+                </HBox>
+
+                <HBox id="hboxEmail" class="hboxEmail">
+                    <Text class="htxtCls" text="H"></Text>
+                    <Label class="hBox2" id="labelEmail" text="Email" labelFor="inputEmail" />
+                    <Input id="inputEmail" width="100px" />
+                    <Button icon="sap-icon://menu2" type="Emphasized" />
+                </HBox>
+            </VBox>
+
+            <VBox class="bgContainerAdrs">
+                <HBox>
+                    <Text id="labelEmail1" class="txtAdrs" text="Premise Address"  />
+                    <CheckBox />
+                    <Text id="labelEmail3" class="txtAdrs" text="Notes"  />
+                </HBox>
+                <TextArea value="ajajshdgdgdgdgdgdgdgdhdehdehd" editable="false"/>
+                <HBox>
+                    <Text id="labelEmail12"  class="txtAdrs"  text="Premise Address"  />
+                    <CheckBox />
+                    <Text id="labelEmail14"  class="txtAdrs"  text="Fixed"  />
+                </HBox>
+                <TextArea value="ajajshdgdgdgdgdgdgdgdhdehdehd" editable="false"/>
+            </VBox>
+
+            <VBox>
+                <HBox id="hboxBPBalance" class="hBox">
+                    <Label id="labelBPBalance" text="BP Balance" labelFor="inputBPBalance" />
+                    <Input id="inputBPBalance" width="100px" />
+                </HBox>
+
+                <HBox id="hboxAccountBalance" class="hBox">
+                    <Label id="labelAccountBalance" text="Account Balance" labelFor="inputAccountBalance" />
+                    <Input id="inputAccountBalance" width="100px" />
+                    <FlexBox class="lckcls">
+                        <Button icon="sap-icon://locked"/>
+                    </FlexBox>
+                </HBox>
+
+                <HBox id="hboxLastBillDate" class="hBox">
+                    <Label id="labelLastBillDate" text="Last Bill Date" labelFor="inputLastBillDate" />
+                    <Input id="inputLastBillDate" width="100px" />
+                    <Input width="40px" value="FIN" class="inputFin" id="inputFin" />
+                    <FlexBox>
+                        <Button class="lckcls2" text="Next"></Button>
+                    </FlexBox>
+                </HBox>
+            </VBox>
+
+            <HBox>
+                <VBox>
+                    <HBox>
+                        <Label id="labelMRU" text="MRU" labelFor="inputMRU" />
+                        <Input id="inputMRU" width="100px" />
+                    </HBox>
+                    <HBox>
+                        <Label id="labelAMC" text="AMC" labelFor="inputAMC" />
+                        <Input id="inputAMC" width="100px" />
+                    </HBox>
+                    <HBox>
+                        <Label id="labelPerCons" text="Per Cons" labelFor="inputPerCons" />
+                        <Input id="inputPerCons" width="100px" />
+                    </HBox>
+                    <HBox>
+                        <Label id="labelPerConsFrom" text="Per Cons from" labelFor="inputPerConsFrom" />
+                        <Input id="inputPerConsFrom" width="100px" />
+                    </HBox>
+                    <HBox>
+                        <Label id="labelAnnualCons" text="Annual Cons" labelFor="inputAnnualCons" />
+                        <Input id="inputAnnualCons" width="100px" />
+                    </HBox>
+                </VBox>
+
+                <VBox>
+                    <HBox>
+                        <Label id="labelMeter1" text="Meter - 1" labelFor="inputMeter1" />
+                        <Input id="inputMeter1" width="100px" />
+                    </HBox>
+                    <HBox>
+                        <Label id="labelAdditionalInfo" text="Additional info." labelFor="inputAdditionalInfo" />
+                        <Input id="inputAdditionalInfo" width="100px" />
+                    </HBox>
+                    <HBox>
+                        <Label id="labelWaterTariff" text="Water Tariff" labelFor="inputWaterTariff" />
+                        <Input id="inputWaterTariff" width="100px" />
+                    </HBox>
+                    <HBox>
+                        <Label id="labelSewerageTariff" text="Sewerage Tariff" labelFor="inputSewerageTariff" />
+                        <Input id="inputSewerageTariff" width="100px" />
+                    </HBox>
+                    <HBox>
+                        <Label id="labelMeterPriority" text="Meter Priority" labelFor="inputMeterPriority" />
+                        <Input id="inputMeterPriority" width="100px" />
+                    </HBox>
+                </VBox>
+            </HBox>
+        </HBox>
+
+        <FlexBox class="bgContainer">
+            <FlexBox class="homeContainer">
+                <Text text="Home"></Text>
+            </FlexBox>
+        </FlexBox>
+
+        <HBox>
+            <VBox alignItems="Start" height="auto">
+                <HBox class="bgMenuContainer">
+                    <Button icon="sap-icon://list" type="Transparent"/>
+                </HBox>
+                <HBox class="bgMenuContainer">
+                    <Button icon="sap-icon://pushpin-on" type="Transparent"/>
+                </HBox>
+                <HBox class="bgMenuContainer">
+                    <Button icon="sap-icon://add-contact" type="Transparent"/>
+                </HBox>
+                <HBox class="bgMenuContainer">
+                    <Button icon="sap-icon://add-document" type="Transparent"/>
+                </HBox>
+                <HBox class="bgMenuContainer">
+                    <Button icon="sap-icon://show" type="Transparent"/>
+                </HBox>
+                <HBox class="bgMenuContainer">
+                    <Button icon="sap-icon://move" type="Transparent"/>
+                </HBox>
+                <HBox class="bgMenuContainer">
+                    <Button icon="sap-icon://add-favorite" type="Transparent"/>
+                </HBox>
+                <HBox class="bgMenuContainer">
+                    <Button icon="sap-icon://action-settings" type="Transparent"/>
+                </HBox>
+                <HBox class="bgMenuContainer">
+                    <Button icon="sap-icon://history" type="Transparent"/>
+                </HBox>
+                <HBox class="bgMenuContainer">
+                    <Button icon="sap-icon://discussion" type="Transparent"/>
+                </HBox>
+                <HBox class="bgMenuContainer">
+                    <Button icon="sap-icon://money-bills" type="Transparent"/>
+                </HBox>
+            </VBox>
+            <VBox>
+                <Button class="btnrfh" text="Refresh Page"></Button>
+                <VBox class="bgVContainer">
+                    <HBox>
+                        <Text class="priotxt" text="BP Type : Priority Services"></Text>
+                        <Text class="txtBp" text="BP No : 30422353"></Text>
+                    </HBox>
+                    <Text class="txtStchAcc" text="Switch Contract Account"></Text>
+                    <HBox>
+                        <Input class="ipSCA" id="ip"></Input>       
+                        <Button class="btnMenu" icon="sap-icon://menu2"/>         
+                    </HBox>
+                    <HBox>
+                        <VBox>
+                            <Text class="accNum" text="Contract Account - 000100003193"></Text>
+                            <Table width="600px" id="idProductsTable" inset="false">
+                                <columns>
+                                    <Column   width="300px" >
+                                        <Text class="customColumnText" text="Address History" />
+                                    </Column>
+                                    <Column>
+                                        <Text class="customColumnText" text="Move In" />
+                                    </Column>
+                                    <Column>
+                                        <Text class="customColumnText" text="Move Out" />
+                                    </Column>
+                                    <Column>
+                                        <Text class="customColumnText" text="Billing" />
+                                    </Column>
+                                    <Column>
+                                        <Text class="customColumnText" text="Installation" />
+                                    </Column>
+                                </columns>
+
+                                <items>
+                                    <ColumnListItem>
+                                        <cells>
+                                            <Text text="123 Main St" />
+                                            <Text text="2021-01-01" />
+                                            <Text text="2022-01-01" />
+                                            <Text text="Active" />
+                                            <Text text="Completed" />
+                                        </cells>
+                                    </ColumnListItem>
+                                    <ColumnListItem>
+                                        <cells>
+                                            <Text text="456 Elm St" />
+                                            <Text text="2022-02-01" />
+                                            <Text text="2023-03-01" />
+                                            <Text text="Inactive" />
+                                            <Text text="Pending" />
+                                        </cells>
+                                    </ColumnListItem>
+                                </items>
+                            </Table>
+                        </VBox>
+                        <VBox class="tabVbox">
+                            <Text text="Linked To"></Text>
+                              <Table width="600px" id="idProductsTable2" inset="false">
+                                    <columns>
+                                        <Column>
+                                            <Text class="customColumnText" text="Role" />
+                                        </Column>
+                                        <Column>
+                                            <Text class="customColumnText" text="BP Number" />
+                                        </Column>
+                                        <Column>
+                                            <Text class="customColumnText" text="Name" />
+                                        </Column>
+                                        <Column>
+                                            <Text class="customColumnText" text="Valid From" />
+                                        </Column>
+                                        <Column>
+                                            <Text class="customColumnText" text="Valid To" />
+                                        </Column>
+                                        <Column>
+                                            <Text class="customColumnText" text="Consent" />
+                                        </Column>
+                                    </columns>
+
+                                    <items>
+                                        <ColumnListItem>
+                                            <cells>
+                                                <Text text="Customer" />
+                                                <Text text="BP100001" />
+                                                <Text text="John Doe" />
+                                                <Text text="2021-01-01" />
+                                                <Text text="2022-01-01" />
+                                                <Text text="Granted" />
+                                            </cells>
+                                        </ColumnListItem>
+                                        <ColumnListItem>
+                                            <cells>
+                                                <Text text="Supplier" />
+                                                <Text text="BP100002" />
+                                                <Text text="Jane Smith" />
+                                                <Text text="2022-02-01" />
+                                                <Text text="2023-03-01" />
+                                                <Text text="Pending" />
+                                            </cells>
+                                        </ColumnListItem>
+                                    </items>
+                                </Table>
+                        </VBox>
+                    </HBox>
+                </VBox>
+            </VBox>
+        </HBox>
+    </Page>
+</mvc:View>

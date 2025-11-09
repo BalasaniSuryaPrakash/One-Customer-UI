@@ -1,0 +1,190 @@
+.homePage {
+    background-color: #FFEAB5 !important;
+}
+.myCustomButton{
+    background-color: rgb(218, 46, 46) ;
+}
+.greenHeader{
+    background-color: aquamarine !important;
+}
+
+.hBox{
+    margin-left: 50px;
+}
+
+.htxtCls{
+    font-size: 20px;
+    padding-left: 13px;
+    padding-top: 10px;
+    color: cadetblue;
+}
+
+.hboxEmail{
+    padding-left: 11px;
+}
+
+.lckcls{
+    margin-left: 15px;
+}
+
+
+.bgContainer{
+    background-color:  #E6C28E;
+    width: 100vw;
+    height: 30px;
+}
+
+.homeContainer{
+    background-color: whitesmoke;
+    margin-left: 100px;
+    display: flex;
+    justify-content: center;
+    width: 200px;
+}
+.side{
+    background-color: black;
+}
+.bgRfrhContrainer{
+    background-color: #00A9C6;
+    display: flex;
+    align-items: center;
+   
+}
+
+.btnrfh{
+    margin-left: 45vw;
+    margin-top: 25px;
+}
+
+.bgMenuContainer{
+    padding: 5px;
+    background-color: #E6C28E;
+    margin: 2px;
+}
+
+.ipcncls{
+    width: 100px;
+}
+
+Label{
+    margin-right: 10px;
+    margin-top: 10px;
+    font-size: 10px !important;
+}
+
+Text{
+    margin: 10px;
+    font-size: 10px !important;
+}
+
+.priotxt{
+    font-weight: bold;
+}
+.txtBp{
+    font-weight: bold;
+    padding-left:100px;
+}
+
+.bgVContainer{
+    padding-left:30px;
+    padding-top: 20px;
+}
+
+.txtStchAcc{
+    padding-top: 70px;
+    width: 300px;
+}
+
+
+
+.accNum{
+    padding-top: 30px;
+}
+
+.tabVbox{
+    margin-left: 10px;
+}
+
+.customColumnText {
+    color: #00A8B5 !important;
+    font-weight: bold;
+}
+
+Text{
+    text-align: center;
+}
+.radio{
+    padding-left: 10px;
+}
+
+.inputName1{
+    width: 200px;
+}
+
+
+
+
+.btnrfh .sapMBtnInner {
+    background-color:  #00ACC1 !important;   
+    color: white !important;              
+    
+    box-shadow: none !important;
+}
+
+.lckcls2 .sapMBtnInner {
+    background-color:  #00ACC1 !important;   
+    color: white !important;              
+    margin-left: 10px;
+    box-shadow: none !important;
+}
+
+
+
+
+.customForm {
+    background-color: transparent !important; /* Cyan color */
+    
+    border-radius: 8px;
+}
+
+/* Remove SAPUI5 default inner backgrounds and borders */
+.customForm .sapUiFormResGrid,
+.customForm .sapUiFormTitle,
+.customForm .sapUiFormContainer {
+    background: none !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+.telhomcls{
+    margin-left: 5px;
+}
+
+.nameHbox{
+    margin-left: 59px;
+}
+.mobRadio{
+    margin-left: 15px;
+}
+
+.telcls{
+    margin-left: 15px;
+}
+
+.lbmob{
+    margin-right: 6px !important;
+}
+
+.hBox2{
+    margin-left: 32px;
+}
+
+.bgContainerAdrs{
+    margin-left: 50px;
+}
+
+.txtAdrs{
+    margin-top: 10px;
+   
+    font-size: 10px;
+} 
