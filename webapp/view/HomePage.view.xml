@@ -10,7 +10,9 @@
     <Page id="pageHome" class="homePage" title="{i18n>title}">
         <VBox id="vboxMain">
             <HBox id="hboxHeader" class="greenHeader">
+                <HBox class="bgContainerLog">
                 <Button id="btnLog" icon="sap-icon://log" type="Transparent" press="onPress" class="outlinedButton" />
+                </HBox>
                 <HBox class="cancelbtn">
                 <HBox class="myCustomButton custbtn">
                     <Text class="custbtntxt custPrfix" text="1 CUST" />
@@ -21,20 +23,19 @@
                     <Text class="txtCacl" text="End Contact"></Text>
                 </HBox>
                 <HBox class="navRightContainer">
-                    <HBox >
-                        
+                    <HBox class="bgContainerRfh"> 
                         <Button icon="sap-icon://refresh" class="clsRfhbtn"></Button>
                         <Text class="clsRfhtxt" text="Refresh"></Text>
                     </HBox>
                     <FlexBox direction="Row" justifyContent="Start" wrap="Wrap">
-                        <FlexBox class="labelBox complaint"><Text text="Complaint 0" /></FlexBox>
-                        <FlexBox class="labelBox alert"><Text text="Account Alert 0" /></FlexBox>
-                        <FlexBox  class="labelBox telephone"><Text text="Telephone 0" /></FlexBox>
-                        <FlexBox class="labelBox verbal"><Text text="Verbal 0" /></FlexBox>
-                        <FlexBox class="labelBox livechat"><Text text="Live Chat 0" /></FlexBox>
-                        <FlexBox class="labelBox written"><Text text="Written 0" /></FlexBox>
-                        <FlexBox class="labelBox social"><Text text="Social 0" /></FlexBox>
-                        <FlexBox class="labelBox jobs"><Text text="Jobs 1" /></FlexBox>
+                        <FlexBox class=" complaint"><Text class="labelBox" text="Complaint 0" /></FlexBox>
+                        <FlexBox class=" alert"><Text class="labelBox" text="Account Alert 0" /></FlexBox>
+                        <FlexBox  class=" telephone"><Text class="labelBox" text="Telephone 0" /></FlexBox>
+                        <FlexBox class=" verbal"><Text class="labelBox" text="Verbal 0" /></FlexBox>
+                        <FlexBox class=" livechat"><Text class="labelBox" text="Live Chat 0" /></FlexBox>
+                        <FlexBox class=" written"><Text class="labelBox" text="Written 0" /></FlexBox>
+                        <FlexBox class=" social"><Text class="labelBox" text="Social 0" /></FlexBox>
+                        <FlexBox class=" jobs"><Text class="labelBox" text="Jobs 1" /></FlexBox>
                     </FlexBox>
                 </HBox>
             </HBox>
@@ -99,7 +100,7 @@
                     <Label id="labelAccountBalance" text="Account Balance" labelFor="inputAccountBalance" />
                     <Input id="inputAccountBalance" width="100px" />
                     <FlexBox class="lckcls">
-                        <Button icon="sap-icon://locked"/>
+                        <Button class="iconLocked"    id="btnLocked" type="Transparent" press="onPress"     icon="sap-icon://locked"/>
                     </FlexBox>
                 </HBox>
 
@@ -110,6 +111,34 @@
                     <FlexBox>
                         <Button class="lckcls2" text="Next"></Button>
                     </FlexBox>
+                </HBox>
+                <HBox >
+                    <VBox class="bgContainerAAM">
+                        <Text text="AAM" class="boldText boldDesign" />
+                        <Text class="boldText2 boldDesign" text="2"></Text>
+                    </VBox>
+                    <HBox  class="bgContainerType">
+                        <VBox >
+                            <Text class="boldText boldDesign"  text="Type"></Text>
+                            <Text class="boldText2 boldDesign" text="-"></Text>
+                        </VBox>
+                        <VBox >
+                            <Text class="boldText boldDesign"  text="Method"></Text>
+                            <Text class="boldText2 boldDesign" text="Stub"></Text>
+                        </VBox>
+                        <VBox >
+                            <Text class="boldText boldDesign"  text="Frequency"></Text>
+                            <Text class="boldText2 boldDesign" text="-"></Text>
+                        </VBox>
+                        <VBox>
+                            <Text class="boldText boldDesign"  text="Amount"></Text>
+                            <Text class="boldText2 boldDesign" text="0.00"></Text>
+                        </VBox>
+                        <VBox>
+                            <Text class="boldText boldDesign"  text="PPD"></Text>
+                            <Text class="boldText2 boldDesign" text="-"></Text>
+                        </VBox>
+                    </HBox>
                 </HBox>
             </VBox>
             <VBox class="conscls">
@@ -171,37 +200,37 @@
         <HBox>
             <VBox alignItems="Start" height="auto">
                 <HBox class="bgMenuContainer">
-                    <Button icon="sap-icon://list" type="Transparent"/>
+                    <Button icon="sap-icon://list" class="iconItem" type="Transparent"/>
                 </HBox>
                 <HBox class="bgMenuContainer">
-                    <Button icon="sap-icon://pushpin-on" type="Transparent"/>
+                    <Button icon="sap-icon://pushpin-on" class="iconItem"  type="Transparent"/>
                 </HBox>
                 <HBox class="bgMenuContainer">
-                    <Button icon="sap-icon://add-contact" type="Transparent"/>
+                    <Button icon="sap-icon://add-contact" class="iconItem"  type="Transparent"/>
                 </HBox>
                 <HBox class="bgMenuContainer">
-                    <Button icon="sap-icon://add-document" type="Transparent"/>
+                    <Button icon="sap-icon://add-document" class="iconItem"  type="Transparent"/>
                 </HBox>
                 <HBox class="bgMenuContainer">
-                    <Button icon="sap-icon://show" type="Transparent"/>
+                    <Button icon="sap-icon://show"  class="iconItem" type="Transparent"/>
                 </HBox>
                 <HBox class="bgMenuContainer">
-                    <Button icon="sap-icon://move" type="Transparent"/>
+                    <Button icon="sap-icon://move"  class="iconItem" type="Transparent"/>
                 </HBox>
                 <HBox class="bgMenuContainer">
-                    <Button icon="sap-icon://add-favorite" type="Transparent"/>
+                    <Button icon="sap-icon://add-favorite"  class="iconItem" type="Transparent"/>
                 </HBox>
                 <HBox class="bgMenuContainer">
-                    <Button icon="sap-icon://action-settings" type="Transparent"/>
+                    <Button icon="sap-icon://action-settings" class="iconItem"  type="Transparent"/>
                 </HBox>
                 <HBox class="bgMenuContainer">
-                    <Button icon="sap-icon://history" type="Transparent"/>
+                    <Button icon="sap-icon://history" class="iconItem"  type="Transparent"/>
                 </HBox>
                 <HBox class="bgMenuContainer">
-                    <Button icon="sap-icon://discussion" type="Transparent"/>
+                    <Button icon="sap-icon://discussion" class="iconItem"  type="Transparent"/>
                 </HBox>
                 <HBox class="bgMenuContainer">
-                    <Button icon="sap-icon://money-bills" type="Transparent"/>
+                    <Button icon="sap-icon://money-bills" class="iconItem"  type="Transparent"/>
                 </HBox>
             </VBox>
             <VBox>

@@ -56,7 +56,7 @@
 
 .bgMenuContainer{
     padding: 5px;
-    background-color: #E6C28E;
+    background-color: #5C5346;
     margin: 2px;
 }
 
@@ -224,7 +224,10 @@ Text{
 
 .outlinedButton{
      background-color: #3E7A94;
+     
 }
+
+
 
 .outlinedButton .sapUiIcon {
     
@@ -233,6 +236,9 @@ Text{
     
 }
 
+.bgContainerLog{
+    background-color: #3E7A94;
+}
 
  /* background-color: #225D74; */
 
@@ -253,7 +259,8 @@ Text{
 
 .custbtntxt{
     color: white !important; 
-    padding-top: 8px;
+    padding-top: 5px;
+    font-size: 20px;
 }
 
 .custbtn{
@@ -270,7 +277,7 @@ Text{
 }
 
 .custbtn {
-    clip-path: polygon(0 0, 100% 0, 100% calc(100% - 30px), calc(100% - 20px) 100%, 0 100%); 
+    clip-path: polygon(0 0, 100% 0, 100% calc(100% - 30px), calc(100% - 10px) 100%, 0 100%); 
 }
 
 .iconCancel .sapUiIcon {
@@ -282,7 +289,7 @@ Text{
 
 .cancelbtn{
      background-color:  #fdfeff !important; 
-    clip-path: polygon(0 0, 100% 0, 100% calc(100% - 30px), calc(100% - 20px) 100%, 0 100%); 
+    clip-path: polygon(0 0, 100% 0, 100% calc(100% - 30px), calc(100% - 10px) 100%, 0 100%); 
 
      }
 
@@ -306,17 +313,16 @@ Text{
 
 .clsRfhtxt{
     color: black;
-    padding-top: 8px;
+    padding: 8px;
 }
 
 .labelBox{
-    padding: 8px;
+    padding: 10px;
     color: #fff !important;
 }
 
 
-.complaint { background-color: #c0392b;
-color: white; }
+.complaint { background-color: #c0392b;}
 .alert { background-color: #f39c12; }
 .telephone { background-color: #27ae60; }
 .verbal { background-color: #a93226; }
@@ -324,3 +330,67 @@ color: white; }
 .written { background-color: #2980b9; }
 .social { background-color: #1abc9c; }
 .jobs { background-color: #b7950b; }
+
+.bgContainerRfh{
+    padding-left: 8px;
+    padding-right: 8px;
+    
+}
+
+.iconItem .sapUiIcon {
+    
+    color:#F8F5EE !important; 
+   
+    
+}
+
+
+
+.iconLocked{
+     background-color: #FFEAB5 !important;
+     margin-left: 35px;
+     
+}
+
+
+
+.iconLocked .sapUiIcon {
+    
+    color: #3A8DBF !important; 
+   
+    
+}
+
+.boldText{
+    
+    
+   
+}
+
+.boldText2{
+    
+    padding-left: 20px;
+    padding-right: 10px;
+    padding-bottom: 5px;
+    
+}
+
+
+.boldDesign{
+    color: white;
+    font-weight: bold;
+    font-size: 10px;
+}
+
+.bgContainerAAM{
+    background-color: #FFA500;
+    
+    margin-left: 50px;
+    margin-top: 10px;
+}
+
+.bgContainerType{
+    margin-left: 5px;
+    margin-top: 10px;
+    background-color: #4B8B3B ;
+}
